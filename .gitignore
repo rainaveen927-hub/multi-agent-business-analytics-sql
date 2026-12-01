@@ -1,0 +1,8 @@
+analysis_venv/
+.venv/
+.env
+__pycache__/
+*.pyc
+.streamlit/
+.idea/
+.vscode/
